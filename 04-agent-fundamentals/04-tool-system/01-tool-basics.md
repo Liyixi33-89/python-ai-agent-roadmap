@@ -39,6 +39,9 @@ python 04-agent-fundamentals/examples/basic_agent.py
 
 ## 5. 实战练习
 
+进阶实战：[安全 Tool Calling 执行层 P0 Lab](tool-calling-p0-lab.md)，把 Schema、身份、租户、审批、幂等与审计串成执行链。
+
+
 ### 练习一：最小实现
 
 实现 calculator 与只读检索工具；为读文件工具限定根目录，写/数据库工具先设计审批与最小权限。

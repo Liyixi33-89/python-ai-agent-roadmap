@@ -46,8 +46,18 @@ status: not_started
 ## 路线与规范
 
 - [完整路线](00-roadmap/learning-roadmap.md)、[36周计划](00-roadmap/learning-schedule.md)、[先修](00-roadmap/prerequisites.md)。
-- [技能矩阵](00-roadmap/skill-matrix.md)、[验收清单](00-roadmap/learning-checklist.md)、[目录迁移记录](00-roadmap/migration-v2.md)。
-- [编写规范](CONTRIBUTING.md)、[Coding Agent约定](AGENTS.md)、[知识点模板](templates/knowledge-point.md)。
+- [技能矩阵](00-roadmap/skill-matrix.md)、[必学/选学优先级](00-roadmap/course-priority.md)、[验收清单](00-roadmap/learning-checklist.md)、[目录迁移记录](00-roadmap/migration-v2.md)。
+- [编写规范](CONTRIBUTING.md)、[Coding Agent执行规则](AGENTS.md)、[知识点模板](templates/knowledge-point.md)、[学习任务模板](templates/learning-task.md)、[阶段验收模板](templates/acceptance-report.md)。
+
+## 推荐执行方式
+
+1. 先看 [必学/选学优先级](00-roadmap/course-priority.md)，确定当前主线范围。
+2. 通过 `python scripts/learning_manager.py next --limit 5` 获取满足先修的候选课程。
+3. 每次只完成一个知识点或一个明确的小任务，按 [学习任务模板](templates/learning-task.md) 留下证据。
+4. 通过代码、测试和解释验收后，再由学习者确认是否更新课程状态。
+5. 阶段结束使用 [阶段验收模板](templates/acceptance-report.md) 记录结果。
+
+不要把课程阅读完成率等同于工程能力；必学课程、项目交付、真实集成和生产就绪是不同验收层级。
 
 ## ReAct主线
 

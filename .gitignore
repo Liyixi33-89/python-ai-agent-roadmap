@@ -1,32 +1,29 @@
-# Python 缓存与字节码
+# Python
 __pycache__/
 *.py[cod]
-*.pyo
-
-# 虚拟环境与依赖
-.venv/
-venv/
-env/
-*.egg-info/
-
-# 测试运行产物
-.test-react-*/
+*$py.class
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
 .coverage
 htmlcov/
-*.sqlite
-*.sqlite-journal
-*.sqlite-wal
-*.sqlite-shm
 
-# 环境变量与凭据（密钥只留执行层环境）
+# Local environments and secrets
+.venv/
+venv/
 .env
 .env.*
 !.env.example
 
-# 编辑器与操作系统
+# Runtime/test artifacts
+*.sqlite
+*.sqlite3
+*.db
+.test-*/
+.pytest_tmp/
+
+# Editor / OS
 .vscode/
 .idea/
-*.swp
 .DS_Store
 Thumbs.db

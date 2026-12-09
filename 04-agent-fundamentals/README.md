@@ -46,3 +46,8 @@ status: not_started
 - [ ] 能用固定样本评价成功、无答案、权限/故障与恢复。
 
 [总路线](../00-roadmap/learning-roadmap.md) · [模式索引](../05-agent-design-patterns/README.md)
+
+## P0 实战与阶段验收
+
+- [P0 单 Agent 核心集成验收](p0-core-integration-acceptance.md)
+- [安全 Tool Calling 执行层实战](04-tool-system/tool-calling-p0-lab.md)

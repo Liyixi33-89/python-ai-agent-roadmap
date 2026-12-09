@@ -40,6 +40,9 @@ python 01-python-foundation/examples/async_tasks.py
 
 ## 5. 实战练习
 
+进阶实战：[有界异步任务执行器 P0 Lab](async-task-executor-p0.md)，覆盖并发上限、单任务超时、总 deadline、TaskGroup 取消与输入边界。
+
+
 ### 练习一：最小实现
 
 运行异步示例后改写成任务执行器，记录峰值并发与每项结果；对整个批次设置总截止时间。
